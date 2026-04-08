@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.section-todos {
+  width: 50%;
+  height: 100vh;
+  border: 1px solid black;
+  margin: 0 auto;
+}
+.todo-content {
+  width: 100%;
+  text-align: center;
+  margin: 10px 0;
+}
+.todo {
+  width: 80%;
+  padding: 4px 6px;
+  font-size: large;
+}
+
+.btn-todo {
+  margin: 8px 0;
+  padding: 8px 8px;
+  border: none;
+  outline: none;
+  background-color: green;
+  color: white;
+  cursor: pointer;
+}
+
+
+.section-todoList{
+  text-align: start;
+}
+
+.todo-heading{
+  text-decoration: underline;
+}
+.section-todoList ul li{
+  list-style-type: none;
+  
+  
+}
+.todo-items{
+display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.todo-items p  {
+  font-size: larger;
+  padding: 5px 5px;
+  
+}
+
+.todo-actions{
+  margin:0 5px;
+}
+.todo-actions button{
+  margin:0 5px;
+}
+
+.para-section{
+  text-align: center;
+  line-height: 50vh;
+  font-weight: bolder;
+  font-size: larger;
+  text-transform: capitalize;
+}
